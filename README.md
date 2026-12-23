@@ -1,4 +1,4 @@
-<img width="1234" height="733" alt="Screenshot 2026-12-23 182138" src="https://github.com/user-attachments/assets/5805b0e0-891c-4d92-ab68-0ab6b5dee532" /># Binance & Multi-CEX New Perpetual Listing 168H Research & Backtest (2-Year Dataset)
+# Binance & Multi-CEX New Perpetual Listing 168H Research & Backtest (2-Year Dataset)
 
 [![Live Dashboard](https://img.shields.io/badge/Live_Backtester-newcoinlab.org-0ea5e9?style=flat-square)](https://newcoinlab.org/?lang=en)
 [![Exchanges](https://img.shields.io/badge/Exchanges-Binance_%7C_OKX_%7C_Bybit_%7C_Bitget-10b981?style=flat-square)](https://newcoinlab.org/?tab=listings&lang=en)
@@ -26,11 +26,9 @@ Arithmetic averages heavily distort new-listing research because a tiny fraction
 - At hour `168` (Day 7), the **median new listing is negative on all 4 exchanges** (`-8.4%` to `-17.8%`), while the arithmetic mean stays positive on Binance, Bybit, and Bitget due to extreme right-tail outliers.
 - Methodology deep dive: [Why Median Beats Mean for First-Week New Listings](https://newcoinlab.org/en/wiki/mean-vs-median).
 
-<img width="1234" height="733" alt="Screenshot 2026-12-23 182138" src="https://github.com/user-attachments/assets/a3bd5ca2-30c9-4056-8108-0b5687490cd7" />
-
+<!-- 📸 SCREENSHOT 1: Drag & drop your NewCoinLab 168H Mean vs Median Curve screenshot here when editing on GitHub -->
 
 ---
-<img width="1233" height="666" alt="Screenshot 2026-12-23 182256" src="https://github.com/user-attachments/assets/3ba6f43a-953c-4426-8d0a-4d0dda4bbfee" />
 
 ## 2. Intrabar 1H High/Low Strategy Backtest Benchmarks (2-Year Window)
 
@@ -59,7 +57,7 @@ Naive close-only backtests dramatically underestimate tail risk on volatile new 
 
 *Cross-exchange structural note:* Early-listing long returns diverge sharply by venue—venues that list mid-cap tokens earlier in their price discovery cycle (such as Bitget) exhibit materially different Hour 2–26 dynamics than venues where perpetuals frequently launch after major spot rallies.
 
-![Uploading Screenshot 2026-12-23 182256.png…]()
+<!-- 📸 SCREENSHOT 2: Drag & drop your NewCoinLab Equity Curve & Backtest KPIs screenshot here when editing on GitHub -->
 
 ---
 
@@ -74,8 +72,7 @@ $$\text{Absorption Days} = \frac{\text{Unlock Value (USD)}}{\sum \text{7D Avg Da
 - **30D Relative Deviation Curve:** Subtracts the cross-sectional median cumulative return of non-HIGH-load altcoins to isolate idiosyncratic pre-unlock drift from market-wide beta.
 - Full methodology docs: [Absorption Days & 6-CEX Spot Pool](https://newcoinlab.org/en/wiki/absorption-days) · [30D Deviation vs Altcoin Median](https://newcoinlab.org/en/wiki/altcoin-deviation).
 
-<img width="1197" height="445" alt="Screenshot 2026-12-23 182418" src="https://github.com/user-attachments/assets/91c4df77-2cb8-4ffe-99cc-dbc7a57fc256" />
-<img width="1190" height="616" alt="Screenshot 2026-12-23 182341" src="https://github.com/user-attachments/assets/c00bd6f2-f5aa-4c8a-9b70-61eb623bcf20" />
+<!-- 📸 SCREENSHOT 3: Drag & drop your NewCoinLab Token Unlock Absorption Days screenshot here when editing on GitHub -->
 
 ---
 
