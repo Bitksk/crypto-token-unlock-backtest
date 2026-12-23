@@ -26,7 +26,7 @@ Arithmetic averages heavily distort new-listing research because a tiny fraction
 - At hour `168` (Day 7), the **median new listing is negative on all 4 exchanges** (`-8.4%` to `-17.8%`), while the arithmetic mean stays positive on Binance, Bybit, and Bitget due to extreme right-tail outliers.
 - Methodology deep dive: [Why Median Beats Mean for First-Week New Listings](https://newcoinlab.org/en/wiki/mean-vs-median).
 
-<!-- 📸 SCREENSHOT 1: Drag & drop your NewCoinLab 168H Mean vs Median Curve screenshot here when editing on GitHub -->
+<img width="1234" height="733" alt="Screenshot 2026-12-23 182138" src="https://github.com/user-attachments/assets/4ca31376-7c73-4940-90ef-4ee19bb86568" />
 
 ---
 
@@ -57,7 +57,7 @@ Naive close-only backtests dramatically underestimate tail risk on volatile new 
 
 *Cross-exchange structural note:* Early-listing long returns diverge sharply by venue—venues that list mid-cap tokens earlier in their price discovery cycle (such as Bitget) exhibit materially different Hour 2–26 dynamics than venues where perpetuals frequently launch after major spot rallies.
 
-<!-- 📸 SCREENSHOT 2: Drag & drop your NewCoinLab Equity Curve & Backtest KPIs screenshot here when editing on GitHub -->
+<img width="1233" height="666" alt="Screenshot 2026-12-23 182256" src="https://github.com/user-attachments/assets/666cbfd1-932b-4228-9c55-0b4659e76041" />
 
 ---
 
@@ -72,7 +72,9 @@ $$\text{Absorption Days} = \frac{\text{Unlock Value (USD)}}{\sum \text{7D Avg Da
 - **30D Relative Deviation Curve:** Subtracts the cross-sectional median cumulative return of non-HIGH-load altcoins to isolate idiosyncratic pre-unlock drift from market-wide beta.
 - Full methodology docs: [Absorption Days & 6-CEX Spot Pool](https://newcoinlab.org/en/wiki/absorption-days) · [30D Deviation vs Altcoin Median](https://newcoinlab.org/en/wiki/altcoin-deviation).
 
-<!-- 📸 SCREENSHOT 3: Drag & drop your NewCoinLab Token Unlock Absorption Days screenshot here when editing on GitHub -->
+<img width="1190" height="616" alt="Screenshot 2026-12-23 182341" src="https://github.com/user-attachments/assets/4e586ac7-12b1-4dcb-853d-0203805f4436" />
+<img width="1197" height="445" alt="Screenshot 2026-12-23 182418" src="https://github.com/user-attachments/assets/64f183ab-87e9-4754-af93-8b0b55e4bd09" />
+
 
 ---
 
